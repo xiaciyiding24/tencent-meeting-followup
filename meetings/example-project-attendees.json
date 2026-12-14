@@ -1,0 +1,47 @@
+{
+  "project_id": "abc-tech-review",
+  "attendees": [
+    {
+      "name": "张三",
+      "role": "client_pm",
+      "company": "ABC科技",
+      "email": "zhangsan@abc-tech.com",
+      "mobile": "13800001111",
+      "wecom_userid": null,
+      "wecom_userid_resolved": false,
+      "wecom_unreachable": false
+    },
+    {
+      "name": "李四",
+      "role": "our_dev_lead",
+      "company": "我方公司",
+      "email": "lisi@ourcompany.com",
+      "mobile": "13900002222",
+      "wecom_userid": "lisi",
+      "wecom_userid_resolved": true,
+      "wecom_unreachable": false
+    },
+    {
+      "name": "王五",
+      "role": "client_dev",
+      "company": "ABC科技",
+      "email": "wangwu@abc-tech.com",
+      "mobile": null,
+      "wecom_userid": null,
+      "wecom_userid_resolved": false,
+      "wecom_unreachable": false
+    },
+    {
+      "name": "赵六",
+      "role": "our_pm",
+      "company": "我方公司",
+      "email": "zhaoliu@ourcompany.com",
+      "mobile": "13700003333",
+      "wecom_userid": "zhaoliu",
+      "wecom_userid_resolved": true,
+      "wecom_unreachable": false
+    }
+  ],
+  "wecom_chatid": null,
+  "collected_at": "2026-07-20T10:30:00"
+}

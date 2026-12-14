@@ -1,0 +1,45 @@
+{
+  "project_id": "abc-tech-review",
+  "reminders": [
+    {
+      "action_item_id": 1,
+      "content": "确认 UI 设计稿并交付开发",
+      "owner": "张三",
+      "email": "zhangsan@abc-tech.com",
+      "wecom_userid": null,
+      "due": "2026-07-25T09:00:00",
+      "criteria": "覆盖三种登录方式完整 UI，含移动端适配",
+      "remind_at": ["2026-07-24T09:00:00", "2026-07-25T09:00:00"],
+      "fired": ["2026-07-24T09:00:00"],
+      "status": "open",
+      "escalate_to": {"email": "zhaoliu@ourcompany.com", "wecom_userid": "zhaoliu"}
+    },
+    {
+      "action_item_id": 2,
+      "content": "申请支付宝商户号",
+      "owner": "张三",
+      "email": "zhangsan@abc-tech.com",
+      "wecom_userid": null,
+      "due": "2026-07-23T09:00:00",
+      "criteria": "商户号审核通过",
+      "remind_at": ["2026-07-23T09:00:00"],
+      "fired": ["2026-07-23T09:00:00"],
+      "status": "overdue",
+      "escalate_to": {"email": "zhaoliu@ourcompany.com", "wecom_userid": "zhaoliu"}
+    },
+    {
+      "action_item_id": 3,
+      "content": "完成用户登录模块开发",
+      "owner": "李四",
+      "email": "lisi@ourcompany.com",
+      "wecom_userid": "lisi",
+      "due": "2026-08-25T09:00:00",
+      "criteria": "通过 30 个测试用例",
+      "remind_at": ["2026-08-18T09:00:00", "2026-08-24T09:00:00", "2026-08-25T09:00:00"],
+      "fired": [],
+      "status": "open",
+      "escalate_to": {"email": "zhaoliu@ourcompany.com", "wecom_userid": "zhaoliu"}
+    }
+  ],
+  "updated_at": "2026-07-22T17:00:00"
+}

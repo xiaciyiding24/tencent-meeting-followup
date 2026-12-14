@@ -1,0 +1,21 @@
+{
+  "project_id": "abc-tech-review",
+  "project_name": "ABC科技 Q3需求评审",
+  "capabilities": {
+    "py_deps": true,
+    "wecom": true,
+    "tencent_cloud": true,
+    "email": true,
+    "detected_at": "2026-07-20T10:00:00"
+  },
+  "current_phase": "phase-6",
+  "phases": {
+    "phase-1": {"status": "done", "completed_at": "2026-07-20T10:30:00", "outputs": ["requirements.json", "attendees.json"]},
+    "phase-2": {"status": "done", "completed_at": "2026-07-20T11:30:00", "outputs": ["meeting.json", "notification.json"]},
+    "phase-3": {"status": "done", "completed_at": "2026-07-22T15:30:00", "outputs": ["transcript.txt", "transcription-meta.json"]},
+    "phase-4": {"status": "done", "completed_at": "2026-07-22T16:30:00", "outputs": ["minutes.txt", "action-items.json"]},
+    "phase-5": {"status": "done", "completed_at": "2026-07-22T17:00:00", "outputs": ["followup.ics", "reminders.json"]},
+    "phase-6": {"status": "in_progress", "completed_at": null, "outputs": []}
+  },
+  "updated_at": "2026-07-23T14:00:00"
+}

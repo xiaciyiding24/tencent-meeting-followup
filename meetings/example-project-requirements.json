@@ -1,0 +1,42 @@
+{
+  "project_id": "abc-tech-review",
+  "project_name": "ABC科技 Q3产品需求评审会",
+  "client_company": "ABC科技有限公司",
+  "meeting_topic": "Q3 产品需求评审 — 用户登录模块 & 支付流程 & 数据看板",
+  "meeting_date_candidates": ["2026-07-22T14:00:00"],
+  "meeting_date_confirmed": "2026-07-22T14:00:00",
+  "sub_topics": [
+    "用户登录模块（微信/账号/手机三种方式）",
+    "支付流程（微信支付 + 支付宝对接）",
+    "数据看板（实时数据 + 导出功能）"
+  ],
+  "communication_summary": [
+    {
+      "source": "email",
+      "date": "2026-07-15",
+      "summary": "甲方产品经理张三发来需求邮件，提出新增微信登录、支付需支持微信/支付宝，要求8月底前上线登录模块"
+    },
+    {
+      "source": "wecom",
+      "date": "2026-07-16",
+      "summary": "我方技术负责人确认支付流程需对接微信支付和支付宝双通道，数据看板的数据源需确认是否包含第三方接口"
+    }
+  ],
+  "client_requirements": [
+    "8月底前上线用户登录模块",
+    "支付需支持微信和支付宝双通道",
+    "数据看板需展示实时数据，支持 Excel 导出",
+    "所有页面需适配移动端"
+  ],
+  "pre_meeting_prep": [
+    "我方需准备技术方案 PPT",
+    "确认历史 bug 修复进度",
+    "准备登录模块原型 demo"
+  ],
+  "open_questions": [
+    "数据看板的数据源是否包含第三方接口？",
+    "移动端适配是否需要支持平板？"
+  ],
+  "source_materials": ["attachments/甲方需求v2.docx"],
+  "collected_at": "2026-07-20T10:30:00"
+}
