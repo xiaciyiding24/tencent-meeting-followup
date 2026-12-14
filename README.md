@@ -279,3 +279,6 @@ A: 音频通过腾讯云 ASR 处理；敏感会议建议使用腾讯会议自带
 - 企业微信仅限企业内部合规使用
 - 对外发送前强制预览确认
 - 审核结论仅作内部参考，最终交付由人工确认
+## English
+
+**End-to-end client-communication follow-up for Tencent Meeting.** Requirement intake from email and WeCom messages; meeting invites with time/agenda/attendees/join links; real-time transcription with dialect and foreign-language translation; post-meeting minutes in text/Word/PPT; follow-up calendars and scheduled reminders with deliverables, dates and acceptance criteria.
