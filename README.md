@@ -12,6 +12,19 @@
 
 ---
 
+<!-- quickstart:start -->
+## ⚡ 30 秒上手
+
+1. **让 Agent 自己装（推荐）**：把本仓库链接发给支持 `SKILL.md` 的 Agent（Claude Code / Codex / WorkBuddy 等），然后说：
+
+   > 帮我安装这个 Skill：https://github.com/xiaciyiding24/tencent-meeting-followup。阅读 SKILL.md 后，用腾讯会议甲方跟进，把这次会议内容整理成纪要并拆出待办。
+
+2. **或者手动加载**：`git clone https://github.com/xiaciyiding24/tencent-meeting-followup.git`，把仓库根目录（`SKILL.md` 所在处）放入你的 Agent Skills 目录。
+
+**环境**：Python · 17 个 MCP 工具 · DeepSeek 可选 · [English quick start ↓](#english) · [回到顶部 ↑](#top)
+<!-- quickstart:end -->
+
+---
 > v1.7 三大升级（MCP stdio 服务 17 工具接入；AI 纪要洞察引擎 5 类模板 DeepSeek 可选；全面审查修复 14 处问题）
 >
 > v1.6.1 修复与优化（超期通知发送失败自动重试；企微 XML 消息去重修复；审核报告 PDF 独立渲染；导出文件名含点号不再误截断；提醒轮询支持 `--project` 过滤）
