@@ -5,37 +5,7 @@ display_name_en: Tencent Meeting Followup
 description_zh: "腾讯会议甲方沟通全流程跟进技能：会前需求采集（邮件/企业微信）、会议通知发送、实时转录（支持方言与外语翻译）、会后纪要生成（纯文本/Word/PPT）、跟进日历与定时提醒、AI 纪要洞察模板（DeepSeek 可选）、MCP 服务接入（17 个标准工具）。"
 description_en: "Full-cycle client-meeting follow-up on Tencent Meeting: pre-meeting requirement capture (email/WeCom), invite sending, live transcription with dialect and foreign-language translation, post-meeting minutes (text/Word/PPT), follow-up calendars and timed reminders, AI insight prompt templates (optional DeepSeek), and a stdio MCP server (17 tools)."
 version: 1.7.0
-description: >
-  腾讯会议甲方沟通全流程跟进技能，覆盖会前需求采集（读邮件/企业微信群消息）、
-  会议通知发送（时间/议题/参会人/腾讯会议入口）、会议实时转录（支持方言与外语翻译）、
-  会后纪要生成（纯文本/Word/PPT）、跟进日历与定时提醒（交付内容/日期/考核标准）、
-  交付前项目审核（公告文稿/设计图文视频音频/开发代码审核）六大阶段。
-  v1.4 新增多格式报告导出：会议纪要 / 跟进看板 / 审核报告 → Word/PDF/Excel/PPT，
-  中文字体双设置（Calibri + 宋体/微软雅黑），真表格斑马纹，PPT 图表中文字体。
-  v1.4.1 修复导出字体显示问题：Excel 改用中文字体、Word 表格字体优化、PDF 字体回退机制增强。
-  v1.5 新增行情异动监控：A 股量比/换手率/主力资金三维量化评分（东财主源+腾讯备源自动降级），
-    支持 watchlist 持久化、告警 JSONL 落盘、阈值自定义，报告可复用邮件/企微通道下发。
-  v1.5.1 提醒轮询加固：check_reminders.py 落地 --json 程序化输出（events/errors 结构），
-    超期通知只在状态翻转时发一次（escalated_at 去重，避免定时任务重复轰炸），
-    修复无 due 字段时的变量引用隐患；新增 15 例回归测试。
-  v1.6 项目健康看板与安全加固：新增 project_dashboard.py（只读聚合全部项目的阶段进度/
-    逾期待办/行动项完成率/审核记录，支持终端/JSON/Markdown 输出）；wecom_callback.py
-    安全加固（project_id 白名单消毒防路径穿越、timestamp 防重放、MsgId 去重、XML 消息解析）；
-    transcribe_helper.py 新增飞书妙记/讯飞听见导出格式自动探测与标准化；
-    setup_check.py 补齐 reportlab（PDF 导出）依赖检测；修复 win32 下 lint 工具输出乱码。
-  v1.6.1 修复与优化：超期通知发送失败不再误写去重标记（下次自动重试）；单条提醒坏时间格式
-    隔离不影响其他提醒（兼容纯日期 due）；企微 XML 消息 MsgId 去重修复（此前完全失效）；
-    审核报告 PDF 独立渲染（此前审核内容丢失）；导出文件名含点号不再被误截断；
-    Excel 统计缺 status 字段按 open 计数；check_reminders.py 新增 --project 项目过滤；
-    market_monitor.py --save-watchlist 免 --watchlist 默认路径；可选依赖与必装依赖分开检测。
-  v1.7 三大升级：① 新增 mcp_server.py（stdio MCP 服务，17 个工具覆盖环境检测/转录/提醒/
-    看板/导出/行情/代码审核/AI 洞察，已通过子进程端到端协议测试）；② 新增 ai_insight_engine.py
-    （纪要提取/行动项/需求采集/文稿审核/跟进周报 5 类提示词模板，可选 DeepSeek 直出，
-    无 DEEPSEEK_API_KEY 自动降级为提示词模式）；③ 全面审查修复 14 处问题（PPT 行动项页
-    空白、缺 status 待办提醒静默失效、停牌股行情报告崩溃、跟进看板 PDF 独立渲染、
-    GBK/BOM 文本读取、带时区时间混比、--json 输出纯净性、能力矩阵按阶段判级等）。
-  可与 tencent-meeting-OCR Skill 联动：OCR Skill 负责会中销售话术辅助（DISC人格/购买阶段/异议处理），
-  本 Skill 负责会前准备+会后跟进+交付审核的甲方项目管理全流程。
+description: "腾讯会议甲方沟通全流程跟进技能：会前需求采集（邮件/企业微信）、会议通知发送、实时转录（支持方言与外语翻译）、会后纪要生成（纯文本/Word/PPT）、跟进日历与定时提醒、AI 纪要洞察模板（DeepSeek 可选）、MCP 服务接入（17 个标准工具）。 适用场景：腾讯会议甲方跟进、会前需求采集、会议通知、会议实时转录、会后纪要、跟进日历与提醒、AI 纪要洞察、交付审核、MCP 会议工具。"
 auto_trigger:
   keywords: [腾讯会议, 甲方沟通, 会议通知, 会议纪要, 实时转录, 方言翻译,
     会后跟进, 交付审核, 甲方对接, 项目跟进日历, 会议转写, 企微发通知,

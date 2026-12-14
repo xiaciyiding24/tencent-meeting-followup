@@ -1,5 +1,17 @@
 # 腾讯会议甲方沟通跟进
 
+<a id="top"></a>
+
+![封面：腾讯会议 甲方跟进 — Tencent Meeting Follow-up](assets/cover.png)
+
+> **中文** · 需求采集 → 会议转录 → 智能纪要 → 跟进督办 → 交付审核，一条流程管到底。
+>
+> **English** · End-to-end Tencent Meeting workflow for client follow-up: requirement intake → transcription → structured minutes → reminders → delivery review, with 17 MCP tools.
+
+**中文** · [English](#english)
+
+---
+
 > v1.7 三大升级（MCP stdio 服务 17 工具接入；AI 纪要洞察引擎 5 类模板 DeepSeek 可选；全面审查修复 14 处问题）
 >
 > v1.6.1 修复与优化（超期通知发送失败自动重试；企微 XML 消息去重修复；审核报告 PDF 独立渲染；导出文件名含点号不再误截断；提醒轮询支持 `--project` 过滤）
@@ -282,3 +294,5 @@ A: 音频通过腾讯云 ASR 处理；敏感会议建议使用腾讯会议自带
 ## English
 
 **End-to-end client-communication follow-up for Tencent Meeting.** Requirement intake from email and WeCom messages; meeting invites with time/agenda/attendees/join links; real-time transcription with dialect and foreign-language translation; post-meeting minutes in text/Word/PPT; follow-up calendars and scheduled reminders with deliverables, dates and acceptance criteria.
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
