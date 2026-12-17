@@ -4,9 +4,9 @@
 
 ![封面：腾讯会议 甲方跟进 — Tencent Meeting Follow-up](assets/cover.png)
 
-> **中文** · 需求采集 → 会议转录 → 智能纪要 → 跟进督办 → 交付审核，一条流程管到底。
+> **中文** · 腾讯会议甲方跟进：会前需求采集、会议通知、实时转录（方言 / 外语翻译）、纪要生成与跟进提醒，17 个 MCP 工具
 >
-> **English** · End-to-end Tencent Meeting workflow for client follow-up: requirement intake → transcription → structured minutes → reminders → delivery review, with 17 MCP tools.
+> **English** · Tencent Meeting client follow-up: requirement intake, invites, live transcription with dialect and foreign-language translation, minutes and reminders; 17 MCP tools
 
 **中文** · [English](#english)
 
