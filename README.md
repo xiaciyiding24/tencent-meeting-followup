@@ -325,3 +325,11 @@ A: 音频通过腾讯云 ASR 处理；敏感会议建议使用腾讯会议自带
 **End-to-end client-communication follow-up for Tencent Meeting.** Requirement intake from email and WeCom messages; meeting invites with time/agenda/attendees/join links; real-time transcription with dialect and foreign-language translation; post-meeting minutes in text/Word/PPT; follow-up calendars and scheduled reminders with deliverables, dates and acceptance criteria.
 
 <p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>
+
+---
+
+## License / 许可
+
+MIT License © 2026 xiaciyiding24 · 可自由使用、复制、修改、合并、发布、分发、再许可及销售，须保留版权与许可声明。见 [LICENSE](LICENSE)。
+
+<p align="right"><sub><a href="#top">↑ 中文 / Back to top</a></sub></p>

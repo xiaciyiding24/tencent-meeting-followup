@@ -24,6 +24,9 @@ auto_trigger:
     - ".*(监控|盯盘|跟踪).*(行情|股票|个股|异动).*"
     - ".*(量比|换手率|主力资金|资金流).*"
     - ".*(项目|全部项目).*(看板|健康|进度|汇总).*"
+license: MIT
+author: "Skill of Me"
+allowed-tools: Bash, Read, Write, Edit, Glob, Grep, WebFetch
 ---
 
 # 腾讯会议甲方沟通跟进
