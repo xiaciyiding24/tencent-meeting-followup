@@ -204,6 +204,7 @@ def test_cli_run_with_json_flag(capsys, monkeypatch):
 
 
 def test_cli_run_success_and_output(tmp_path, capsys, monkeypatch):
+    monkeypatch.setenv("DEEPSEEK_API_KEY", "sk-test")
     body = json.dumps({"choices": [{"message": {"content": "# 纪要\n完成"}}]}).encode()
     monkeypatch.setattr(eng.urllib.request, "urlopen", _fake_urlopen_factory(body))
     out_file = tmp_path / "minutes.md"
